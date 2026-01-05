@@ -608,7 +608,7 @@
         <div class="question">
             <div>
                 <span class="question-number">4</span>
-                <span class="question-text">a big dog</span>
+                <span class="question-text">a bird</span>
             </div>
             
             <div class="image-options">
@@ -1248,7 +1248,7 @@
         <div class="question">
             <div>
                 <span class="question-number">20</span>
-                <span class="question-text">ShRe's got a new dress.</span>
+                <span class="question-text">She's got a new dress.</span>
             </div>
             
             <div class="image-options">
@@ -2751,22 +2751,15 @@ _Test completed on ${new Date().toLocaleDateString()}_`;
                 });
             });
             
-            // Load saved data
-            if (localStorage.getItem('studentName')) {
-                document.getElementById('student-name').value = localStorage.getItem('studentName');
-            }
-            if (localStorage.getItem('studentClass')) {
-                document.getElementById('student-class').value = localStorage.getItem('studentClass');
-            }
+            // УБРАНО: Загрузка сохраненных данных из localStorage
+            // Поля теперь всегда будут пустыми при загрузке
             
-            // Save data on input
-            document.getElementById('student-name').addEventListener('input', function() {
-                localStorage.setItem('studentName', this.value);
-            });
+            // УБРАНО: Сохранение данных в localStorage при вводе
+            // Теперь данные не сохраняются между сессиями
             
-            document.getElementById('student-class').addEventListener('input', function() {
-                localStorage.setItem('studentClass', this.value);
-            });
+            // Поля "Имя" и "Класс" всегда будут пустыми при загрузке страницы
+            document.getElementById('student-name').value = '';
+            document.getElementById('student-class').value = '';
         });
     </script>
 </body>
