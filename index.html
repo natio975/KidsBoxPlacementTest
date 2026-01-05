@@ -1,0 +1,2773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids English Placement Test - Complete (Parts 1 & 2)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Arial Rounded MT Bold', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ffcc00, #ff6699, #33ccff);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.98);
+            border-radius: 25px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 8px solid #4ecdc4;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #ff6b6b;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 #ffd93d;
+        }
+        
+        h1::before {
+            content: "🎨 ";
+        }
+        
+        h1::after {
+            content: " 📚";
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #6b5b95;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .student-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .info-box {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .info-box label {
+            display: block;
+            color: #ff6b6b;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .info-box input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 12px;
+            border: 3px solid #4ecdc4;
+            font-size: 1rem;
+        }
+        
+        .section-title {
+            background-color: #ffd93d;
+            color: #1a535c;
+            padding: 15px;
+            border-radius: 15px;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+            border: 4px solid #ff6b6b;
+            margin-top: 40px;
+        }
+        
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+        
+        .section-title::before {
+            content: "👀 ";
+        }
+        
+        .question {
+            background-color: #f7fff7;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 8px solid #6b5b95;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .question-number {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .question-text {
+            display: inline-block;
+            font-size: 1.5rem;
+            color: #1a535c;
+            vertical-align: middle;
+            font-weight: bold;
+        }
+        
+        /* Стили для Part 1 */
+        .image-options {
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        
+        .image-option {
+            flex: 1;
+            min-width: 150px;
+            max-width: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        
+        .image-option:hover {
+            transform: translateY(-5px);
+            background-color: #e6f7f3;
+        }
+        
+        .image-option input {
+            display: none;
+        }
+        
+        .image-option input:checked + .option-content {
+            border-color: #4ecdc4;
+            background-color: #d4f1eb;
+            transform: scale(1.05);
+        }
+        
+        .option-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px;
+            border-radius: 15px;
+            border: 3px solid transparent;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        .option-img-container {
+            width: 130px;
+            height: 130px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            border-radius: 20px;
+            padding: 15px;
+            border: 4px solid #a8e6cf;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        
+        .option-img {
+            max-width: 100%;
+            max-height: 100%;
+            font-size: 3.5rem;
+        }
+        
+        .option-label {
+            font-size: 1.1rem;
+            color: #1a535c;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .number-emoji {
+            font-size: 2.5rem;
+        }
+        
+        /* Стили для Part 2 */
+        .image-container {
+            text-align: center;
+            margin: 25px 0;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 20px;
+            border: 4px dashed #ff6b6b;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .question-image {
+            max-width: 100%;
+            max-height: 300px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .image-placeholder {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+        
+        .options {
+            margin-top: 20px;
+        }
+        
+        .option {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .option input {
+            display: none;
+        }
+        
+        .option label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: #555;
+            transition: all 0.2s;
+            padding: 15px 20px;
+            border-radius: 12px;
+            width: 100%;
+            border: 2px solid transparent;
+        }
+        
+        .option label:hover {
+            background-color: #f0f8ff;
+            transform: translateX(5px);
+            border-color: #a8e6cf;
+        }
+        
+        .custom-radio {
+            display: inline-block;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 3px solid #6b5b95;
+            margin-right: 15px;
+            position: relative;
+            transition: all 0.2s;
+            flex-shrink: 0;
+        }
+        
+        .option input:checked + label .custom-radio {
+            background-color: #6b5b95;
+            border-color: #1a535c;
+        }
+        
+        .option input:checked + label .custom-radio::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: white;
+        }
+        
+        .option input:checked + label {
+            background-color: #e6e6fa;
+            border-left: 6px solid #6b5b95;
+            font-weight: bold;
+        }
+        
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 18px 35px;
+            border: none;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-check {
+            background-color: #4ecdc4;
+            color: white;
+        }
+        
+        .btn-check::before {
+            content: "🎯 ";
+        }
+        
+        .btn-check:hover {
+            background-color: #1a535c;
+            transform: translateY(-5px);
+        }
+        
+        .btn-check-all {
+            background-color: #6b5b95;
+            color: white;
+        }
+        
+        .btn-check-all::before {
+            content: "🏆 ";
+        }
+        
+        .btn-check-all:hover {
+            background-color: #1a535c;
+            transform: translateY(-5px);
+        }
+        
+        .btn-telegram {
+            background-color: #0088cc;
+            color: white;
+        }
+        
+        .btn-telegram::before {
+            content: "📤 ";
+        }
+        
+        .btn-telegram:hover {
+            background-color: #006699;
+            transform: translateY(-5px);
+        }
+        
+        .result {
+            display: none;
+            margin-top: 40px;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+            border: 5px solid #4ecdc4;
+        }
+        
+        .result h2 {
+            color: #1a535c;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .result h2::before {
+            content: "🏆 ";
+        }
+        
+        .score {
+            font-size: 4rem;
+            color: #ff6b6b;
+            font-weight: bold;
+            text-shadow: 3px 3px 0 #ffd93d;
+            margin: 20px 0;
+        }
+        
+        .congratulations {
+            font-size: 1.5rem;
+            color: #1a535c;
+            line-height: 1.6;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+        }
+        
+        .confetti {
+            position: fixed;
+            width: 15px;
+            height: 15px;
+            background-color: #ff6b6b;
+            top: -20px;
+            border-radius: 50%;
+            animation: fall 5s linear infinite;
+            z-index: -1;
+        }
+        
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .question-text {
+                font-size: 1.3rem;
+            }
+            
+            .image-options {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .image-option {
+                max-width: 100%;
+                width: 100%;
+            }
+            
+            .option-img-container {
+                width: 140px;
+                height: 140px;
+            }
+            
+            .btn {
+                padding: 15px 25px;
+                font-size: 1rem;
+            }
+            
+            .option-img {
+                font-size: 3rem;
+            }
+            
+            .number-emoji {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kids English Level Test</h1>
+        <div class="subtitle">Complete Placement Test (Parts 1 & 2) 📚</div>
+        
+        <div class="student-info">
+            <div class="info-box">
+                <label for="student-name">Your Name:</label>
+                <input type="text" id="student-name" placeholder="Enter your name ✏️">
+            </div>
+            <div class="info-box">
+                <label for="student-class">Your Class:</label>
+                <input type="text" id="student-class" placeholder="Enter your class 🏫">
+            </div>
+        </div>
+		
+        
+        <!-- Part 1: Questions 1-25 (все видны сразу) -->
+        <div class="section-title">Part 1: Read and choose the correct picture (Questions 1-25)</div>
+        
+        <!-- Вопрос 1 -->
+        <div class="question">
+            <div>
+                <span class="question-number">1</span>
+                <span class="question-text">five</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q1a" name="q1" value="a">
+                    <label for="q1a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji">4️⃣</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q1b" name="q1" value="b">
+                    <label for="q1b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji">5️⃣</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q1c" name="q1" value="c">
+                    <label for="q1c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji">6️⃣</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 2 -->
+        <div class="question">
+            <div>
+                <span class="question-number">2</span>
+                <span class="question-text">pencil</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q2a" name="q2" value="a">
+                    <label for="q2a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">✏️</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q2b" name="q2" value="b">
+                    <label for="q2b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">📘</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q2c" name="q2" value="c">
+                    <label for="q2c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍎</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 3 -->
+        <div class="question">
+            <div>
+                <span class="question-number">3</span>
+                <span class="question-text">ball</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q3a" name="q3" value="a">
+                    <label for="q3a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐱</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q3b" name="q3" value="b">
+                    <label for="q3b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏠</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q3c" name="q3" value="c">
+                    <label for="q3c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">⚽</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 4 -->
+        <div class="question">
+            <div>
+                <span class="question-number">4</span>
+                <span class="question-text">a big dog</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q4a" name="q4" value="a">
+                    <label for="q4a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐱</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q4b" name="q4" value="b">
+                    <label for="q4b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐦</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q4c" name="q4" value="c">
+                    <label for="q4c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐕</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 5 -->
+        <div class="question">
+            <div>
+                <span class="question-number">5</span>
+                <span class="question-text">eyes</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q5a" name="q5" value="a">
+                    <label for="q5a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👀</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q5b" name="q5" value="b">
+                    <label for="q5b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👂</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q5c" name="q5" value="c">
+                    <label for="q5c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👃</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 6 -->
+        <div class="question">
+            <div>
+                <span class="question-number">6</span>
+                <span class="question-text">I've got a long tail.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q6a" name="q6" value="a">
+                    <label for="q6a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐶</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q6b" name="q6" value="b">
+                    <label for="q6b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐒</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q6c" name="q6" value="c">
+                    <label for="q6c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐻</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 7 -->
+        <div class="question">
+            <div>
+                <span class="question-number">7</span>
+                <span class="question-text">socks</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q7a" name="q7" value="a">
+                    <label for="q7a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👕</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q7b" name="q7" value="b">
+                    <label for="q7b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👖</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q7c" name="q7" value="c">
+                    <label for="q7c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🧦</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 8 -->
+        <div class="question">
+            <div>
+                <span class="question-number">8</span>
+                <span class="question-text">I can ride a bike.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q8a" name="q8" value="a">
+                    <label for="q8a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🚲</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q8b" name="q8" value="b">
+                    <label for="q8b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏊</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q8c" name="q8" value="c">
+                    <label for="q8c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏃</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 9 -->
+        <div class="question">
+            <div>
+                <span class="question-number">9</span>
+                <span class="question-text">bed</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q9a" name="q9" value="a">
+                    <label for="q9a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍽️</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q9b" name="q9" value="b">
+                    <label for="q9b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🛏️</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q9c" name="q9" value="c">
+                    <label for="q9c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🛁</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 10 -->
+        <div class="question">
+            <div>
+                <span class="question-number">10</span>
+                <span class="question-text">I like ice cream.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q10a" name="q10" value="a">
+                    <label for="q10a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍎</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q10b" name="q10" value="b">
+                    <label for="q10b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍕</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q10c" name="q10" value="c">
+                    <label for="q10c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍦</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 11 -->
+        <div class="question">
+            <div>
+                <span class="question-number">11</span>
+                <span class="question-text">eighteen</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q11a" name="q11" value="a">
+                    <label for="q11a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji" style="font-size: 2.2rem">16</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q11b" name="q11" value="b">
+                    <label for="q11b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji" style="font-size: 2.2rem">18</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q11c" name="q11" value="c">
+                    <label for="q11c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji" style="font-size: 2.2rem">20</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 12 -->
+        <div class="question">
+            <div>
+                <span class="question-number">12</span>
+                <span class="question-text">This is a kite.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q12a" name="q12" value="a">
+                    <label for="q12a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🎈</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q12b" name="q12" value="b">
+                    <label for="q12b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🪁</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q12c" name="q12" value="c">
+                    <label for="q12c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">✈️</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 13 -->
+        <div class="question">
+            <div>
+                <span class="question-number">13</span>
+                <span class="question-text">chair</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q13a" name="q13" value="a">
+                    <label for="q13a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">💡</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q13b" name="q13" value="b">
+                    <label for="q13b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">📺</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q13c" name="q13" value="c">
+                    <label for="q13c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🪑</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 14 -->
+        <div class="question">
+            <div>
+                <span class="question-number">14</span>
+                <span class="question-text">They're eating fruit.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q14a" name="q14" value="a">
+                    <label for="q14a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍔</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q14b" name="q14" value="b">
+                    <label for="q14b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍎</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q14c" name="q14" value="c">
+                    <label for="q14c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🍕</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 15 -->
+        <div class="question">
+            <div>
+                <span class="question-number">15</span>
+                <span class="question-text">juice</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q15a" name="q15" value="a">
+                    <label for="q15a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🧃</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q15b" name="q15" value="b">
+                    <label for="q15b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🥛</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q15c" name="q15" value="c">
+                    <label for="q15c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">☕</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 16 -->
+        <div class="question">
+            <div>
+                <span class="question-number">16</span>
+                <span class="question-text">It can swim and jump.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q16a" name="q16" value="a">
+                    <label for="q16a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐦</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q16b" name="q16" value="b">
+                    <label for="q16b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐢</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q16c" name="q16" value="c">
+                    <label for="q16c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🐸</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 17 -->
+        <div class="question">
+            <div>
+                <span class="question-number">17</span>
+                <span class="question-text">badminton</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q17a" name="q17" value="a">
+                    <label for="q17a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏸</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q17b" name="q17" value="b">
+                    <label for="q17b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏓</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q17c" name="q17" value="c">
+                    <label for="q17c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🎾</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 18 -->
+        <div class="question">
+            <div>
+                <span class="question-number">18</span>
+                <span class="question-text">There is a hospital in my town.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q18a" name="q18" value="a">
+                    <label for="q18a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏥</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q18b" name="q18" value="b">
+                    <label for="q18b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏫</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q18c" name="q18" value="c">
+                    <label for="q18c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">⛪</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 19 -->
+        <div class="question">
+            <div>
+                <span class="question-number">19</span>
+                <span class="question-text">family</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q19a" name="q19" value="a">
+                    <label for="q19a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👵</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q19b" name="q19" value="b">
+                    <label for="q19b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👶</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q19c" name="q19" value="c">
+                    <label for="q19c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👨‍👩‍👧‍👦</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 20 -->
+        <div class="question">
+            <div>
+                <span class="question-number">20</span>
+                <span class="question-text">ShRe's got a new dress.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q20a" name="q20" value="a">
+                    <label for="q20a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🧥</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q20b" name="q20" value="b">
+                    <label for="q20b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👗</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q20c" name="q20" value="c">
+                    <label for="q20c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👚</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 21 -->
+        <div class="question">
+            <div>
+                <span class="question-number">21</span>
+                <span class="question-text">fifty</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q21a" name="q21" value="a">
+                    <label for="q21a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji" style="font-size: 2.2rem">40</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q21b" name="q21" value="b">
+                    <label for="q21b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji" style="font-size: 2.2rem">60</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q21c" name="q21" value="c">
+                    <label for="q21c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img number-emoji" style="font-size: 2.2rem">50</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 22 -->
+        <div class="question">
+            <div>
+                <span class="question-number">22</span>
+                <span class="question-text">He works on a farm.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q22a" name="q22" value="a">
+                    <label for="q22a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👨‍🏫</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q22b" name="q22" value="b">
+                    <label for="q22b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👨‍🍳</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q22c" name="q22" value="c">
+                    <label for="q22c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">👨‍🌾</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 23 -->
+        <div class="question">
+            <div>
+                <span class="question-number">23</span>
+                <span class="question-text">headache</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q23a" name="q23" value="a">
+                    <label for="q23a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🤒</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q23b" name="q23" value="b">
+                    <label for="q23b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🤕</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q23c" name="q23" value="c">
+                    <label for="q23c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🤧</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 24 -->
+        <div class="question">
+            <div>
+                <span class="question-number">24</span>
+                <span class="question-text">He's very strong.</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q24a" name="q24" value="a">
+                    <label for="q24a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🏃</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q24b" name="q24" value="b">
+                    <label for="q24b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">💪</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q24c" name="q24" value="c">
+                    <label for="q24c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🧠</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 25 -->
+        <div class="question">
+            <div>
+                <span class="question-number">25</span>
+                <span class="question-text">snow</span>
+            </div>
+            
+            <div class="image-options">
+                <div class="image-option">
+                    <input type="radio" id="q25a" name="q25" value="a">
+                    <label for="q25a" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">❄️</div>
+                        </div>
+                        <div class="option-label">A</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q25b" name="q25" value="b">
+                    <label for="q25b" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">☀️</div>
+                        </div>
+                        <div class="option-label">B</div>
+                    </label>
+                </div>
+                
+                <div class="image-option">
+                    <input type="radio" id="q25c" name="q25" value="c">
+                    <label for="q25c" class="option-content">
+                        <div class="option-img-container">
+                            <div class="option-img">🌧️</div>
+                        </div>
+                        <div class="option-label">C</div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Part 2: Questions 26-50 (все видны сразу) -->
+        <div class="section-title">Part 2: Look at the picture and choose (Questions 26-50)</div>
+        
+        <!-- Вопрос 26 -->
+        <div class="question">
+            <div>
+                <span class="question-number">26</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/26.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q26a" name="q26" value="a">
+                    <label for="q26a">
+                        <span class="custom-radio"></span>
+                        She's exciting.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q26b" name="q26" value="b">
+                    <label for="q26b">
+                        <span class="custom-radio"></span>
+                        She's difficult.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q26c" name="q26" value="c">
+                    <label for="q26c">
+                        <span class="custom-radio"></span>
+                        She's busy.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 27 -->
+        <div class="question">
+            <div>
+                <span class="question-number">27</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+ <div class="image-container">
+    <img src="images/27.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q27a" name="q27" value="a">
+                    <label for="q27a">
+                        <span class="custom-radio"></span>
+                        He's running quickly.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q27b" name="q27" value="b">
+                    <label for="q27b">
+                        <span class="custom-radio"></span>
+                        He's running good.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q27c" name="q27" value="c">
+                    <label for="q27c">
+                        <span class="custom-radio"></span>
+                        He's running quick.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 28 -->
+        <div class="question">
+            <div>
+                <span class="question-number">28</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/28.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q28a" name="q28" value="a">
+                    <label for="q28a">
+                        <span class="custom-radio"></span>
+                        She go to the doctor's yesterday.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q28b" name="q28" value="b">
+                    <label for="q28b">
+                        <span class="custom-radio"></span>
+                        She goed to the doctor's yesterday.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q28c" name="q28" value="c">
+                    <label for="q28c">
+                        <span class="custom-radio"></span>
+                        She went to the doctor's yesterday.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 29 -->
+        <div class="question">
+            <div>
+                <span class="question-number">29</span>
+                <span class="question-text">Look at the picture and choose the correct word:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/29.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q29a" name="q29" value="a">
+                    <label for="q29a">
+                        <span class="custom-radio"></span>
+                        twelve
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q29b" name="q29" value="b">
+                    <label for="q29b">
+                        <span class="custom-radio"></span>
+                        twelfth
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q29c" name="q29" value="c">
+                    <label for="q29c">
+                        <span class="custom-radio"></span>
+                        twelveth
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 30 -->
+        <div class="question">
+            <div>
+                <span class="question-number">30</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/30.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q30a" name="q30" value="a">
+                    <label for="q30a">
+                        <span class="custom-radio"></span>
+                        I could read when I was six.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q30b" name="q30" value="b">
+                    <label for="q30b">
+                        <span class="custom-radio"></span>
+                        I couldn't read when I am six.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q30c" name="q30" value="c">
+                    <label for="q30c">
+                        <span class="custom-radio"></span>
+                        I can read when I was six.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 31 -->
+        <div class="question">
+            <div>
+                <span class="question-number">31</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/31.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q31a" name="q31" value="a">
+                    <label for="q31a">
+                        <span class="custom-radio"></span>
+                        The horse is thirsty than the dog.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q31b" name="q31" value="b">
+                    <label for="q31b">
+                        <span class="custom-radio"></span>
+                        The horse is thirster than the dog.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q31c" name="q31" value="c">
+                    <label for="q31c">
+                        <span class="custom-radio"></span>
+                        The horse is thirstier than the dog.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 32 -->
+        <div class="question">
+            <div>
+                <span class="question-number">32</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/32.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q32a" name="q32" value="a">
+                    <label for="q32a">
+                        <span class="custom-radio"></span>
+                        Giraffes are the taller animals in the world.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q32b" name="q32" value="b">
+                    <label for="q32b">
+                        <span class="custom-radio"></span>
+                        Giraffes are the tallest animals in the world.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q32c" name="q32" value="c">
+                    <label for="q32c">
+                        <span class="custom-radio"></span>
+                        Giraffes are tallest than animals in the world.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 33 -->
+        <div class="question">
+            <div>
+                <span class="question-number">33</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/33.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q33a" name="q33" value="a">
+                    <label for="q33a">
+                        <span class="custom-radio"></span>
+                        He didn't ate sandwiches for dinner.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q33b" name="q33" value="b">
+                    <label for="q33b">
+                        <span class="custom-radio"></span>
+                        He not eat sandwiches for dinner.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q33c" name="q33" value="c">
+                    <label for="q33c">
+                        <span class="custom-radio"></span>
+                        He didn't eat sandwiches for dinner.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 34 -->
+        <div class="question">
+            <div>
+                <span class="question-number">34</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/34.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q34a" name="q34" value="a">
+                    <label for="q34a">
+                        <span class="custom-radio"></span>
+                        The man walked in the library.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q34b" name="q34" value="b">
+                    <label for="q34b">
+                        <span class="custom-radio"></span>
+                        The man walked into the library.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q34c" name="q34" value="c">
+                    <label for="q34c">
+                        <span class="custom-radio"></span>
+                        The man walked on the library.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 35 -->
+        <div class="question">
+            <div>
+                <span class="question-number">35</span>
+                <span class="question-text">Look at the picture and choose the correct time:</span>
+            </div>
+            
+           <div class="image-container">
+    <img src="images/35.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q35a" name="q35" value="a">
+                    <label for="q35a">
+                        <span class="custom-radio"></span>
+                        It's half past two.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q35b" name="q35" value="b">
+                    <label for="q35b">
+                        <span class="custom-radio"></span>
+                        It's quarter past two.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q35c" name="q35" value="c">
+                    <label for="q35c">
+                        <span class="custom-radio"></span>
+                        It's quarter to two.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 36 -->
+        <div class="question">
+            <div>
+                <span class="question-number">36</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/36.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q36a" name="q36" value="a">
+                    <label for="q36a">
+                        <span class="custom-radio"></span>
+                        They're going to catch the bus.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q36b" name="q36" value="b">
+                    <label for="q36b">
+                        <span class="custom-radio"></span>
+                        They going to catch the bus.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q36c" name="q36" value="c">
+                    <label for="q36c">
+                        <span class="custom-radio"></span>
+                        They go to catch the bus.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 37 -->
+        <div class="question">
+            <div>
+                <span class="question-number">37</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/37.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q37a" name="q37" value="a">
+                    <label for="q37a">
+                        <span class="custom-radio"></span>
+                        This is the room which you brush your teeth.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q37b" name="q37" value="b">
+                    <label for="q37b">
+                        <span class="custom-radio"></span>
+                        This is the room where you brush your teeth.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q37c" name="q37" value="c">
+                    <label for="q37c">
+                        <span class="custom-radio"></span>
+                        This is the room who you brush your teeth.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 38 -->
+        <div class="question">
+            <div>
+                <span class="question-number">38</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/38.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q38a" name="q38" value="a">
+                    <label for="q38a">
+                        <span class="custom-radio"></span>
+                        He was eat dinner at 8 o' clock.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q38b" name="q38" value="b">
+                    <label for="q38b">
+                        <span class="custom-radio"></span>
+                        He was ate dinner at 8 o' clock.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q38c" name="q38" value="c">
+                    <label for="q38c">
+                        <span class="custom-radio"></span>
+                        He was eating dinner at 8 o' clock.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 39 -->
+        <div class="question">
+            <div>
+                <span class="question-number">39</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/39.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q39a" name="q39" value="a">
+                    <label for="q39a">
+                        <span class="custom-radio"></span>
+                        The first month of the year is January.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q39b" name="q39" value="b">
+                    <label for="q39b">
+                        <span class="custom-radio"></span>
+                        The first month of the year is July.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q39c" name="q39" value="c">
+                    <label for="q39c">
+                        <span class="custom-radio"></span>
+                        The first month of the year is June.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 40 -->
+        <div class="question">
+            <div>
+                <span class="question-number">40</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/40.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q40a" name="q40" value="a">
+                    <label for="q40a">
+                        <span class="custom-radio"></span>
+                        Is paper made to wood?
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q40b" name="q40" value="b">
+                    <label for="q40b">
+                        <span class="custom-radio"></span>
+                        Is paper made of wood?
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q40c" name="q40" value="c">
+                    <label for="q40c">
+                        <span class="custom-radio"></span>
+                        Is paper made in wood?
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 41 -->
+        <div class="question">
+            <div>
+                <span class="question-number">41</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/41.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q41a" name="q41" value="a">
+                    <label for="q41a">
+                        <span class="custom-radio"></span>
+                        The tea looks like hot.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q41b" name="q41" value="b">
+                    <label for="q41b">
+                        <span class="custom-radio"></span>
+                        The tea look hot.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q41c" name="q41" value="c">
+                    <label for="q41c">
+                        <span class="custom-radio"></span>
+                        The tea looks hot.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 42 -->
+        <div class="question">
+            <div>
+                <span class="question-number">42</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+           <div class="image-container">
+    <img src="images/42.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q42a" name="q42" value="a">
+                    <label for="q42a">
+                        <span class="custom-radio"></span>
+                        You shouldn't to carry heavy bags.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q42b" name="q42" value="b">
+                    <label for="q42b">
+                        <span class="custom-radio"></span>
+                        You shouldn't carried heavy bags.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q42c" name="q42" value="c">
+                    <label for="q42c">
+                        <span class="custom-radio"></span>
+                        You shouldn't carry heavy bags.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 43 -->
+        <div class="question">
+            <div>
+                <span class="question-number">43</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/43.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q43a" name="q43" value="a">
+                    <label for="q43a">
+                        <span class="custom-radio"></span>
+                        She win the match.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q43b" name="q43" value="b">
+                    <label for="q43b">
+                        <span class="custom-radio"></span>
+                        She's won the match.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q43c" name="q43" value="c">
+                    <label for="q43c">
+                        <span class="custom-radio"></span>
+                        She's winned the match.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 44 -->
+        <div class="question">
+            <div>
+                <span class="question-number">44</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/44.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q44a" name="q44" value="a">
+                    <label for="q44a">
+                        <span class="custom-radio"></span>
+                        Will the rocket go to the moon?
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q44b" name="q44" value="b">
+                    <label for="q44b">
+                        <span class="custom-radio"></span>
+                        Will the rocket goes to the moon?
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q44c" name="q44" value="c">
+                    <label for="q44c">
+                        <span class="custom-radio"></span>
+                        Will the rocket going to the moon?
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 45 -->
+        <div class="question">
+            <div>
+                <span class="question-number">45</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/45.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q45a" name="q45" value="a">
+                    <label for="q45a">
+                        <span class="custom-radio"></span>
+                        They were walked in the forest when they seeing an owl.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q45b" name="q45" value="b">
+                    <label for="q45b">
+                        <span class="custom-radio"></span>
+                        They're walking in the forest when they're seeing an owl.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q45c" name="q45" value="c">
+                    <label for="q45c">
+                        <span class="custom-radio"></span>
+                        They were walking in the forest when they saw an owl.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 46 -->
+        <div class="question">
+            <div>
+                <span class="question-number">46</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/46.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q46a" name="q46" value="a">
+                    <label for="q46a">
+                        <span class="custom-radio"></span>
+                        There are enough foods to eat.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q46b" name="q46" value="b">
+                    <label for="q46b">
+                        <span class="custom-radio"></span>
+                        There is enough food to eat.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q46c" name="q46" value="c">
+                    <label for="q46c">
+                        <span class="custom-radio"></span>
+                        There are enough food to eat.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 47 -->
+        <div class="question">
+            <div>
+                <span class="question-number">47</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/47.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q47a" name="q47" value="a">
+                    <label for="q47a">
+                        <span class="custom-radio"></span>
+                        The door bell rang but no-one was at the door.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q47b" name="q47" value="b">
+                    <label for="q47b">
+                        <span class="custom-radio"></span>
+                        The door bell rang but anyone was at the door.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q47c" name="q47" value="c">
+                    <label for="q47c">
+                        <span class="custom-radio"></span>
+                        The door bell rang but everyone was at the door.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 48 -->
+        <div class="question">
+            <div>
+                <span class="question-number">48</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/48.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q48a" name="q48" value="a">
+                    <label for="q48a">
+                        <span class="custom-radio"></span>
+                        They might need their coats.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q48b" name="q48" value="b">
+                    <label for="q48b">
+                        <span class="custom-radio"></span>
+                        They might to need their coats.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q48c" name="q48" value="c">
+                    <label for="q48c">
+                        <span class="custom-radio"></span>
+                        They may to need their coats.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 49 -->
+        <div class="question">
+            <div>
+                <span class="question-number">49</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/49.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q49a" name="q49" value="a">
+                    <label for="q49a">
+                        <span class="custom-radio"></span>
+                        He's excited.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q49b" name="q49" value="b">
+                    <label for="q49b">
+                        <span class="custom-radio"></span>
+                        He's afraid.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q49c" name="q49" value="c">
+                    <label for="q49c">
+                        <span class="custom-radio"></span>
+                        He's brave.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вопрос 50 -->
+        <div class="question">
+            <div>
+                <span class="question-number">50</span>
+                <span class="question-text">Look at the picture and choose the correct sentence:</span>
+            </div>
+            
+            <div class="image-container">
+    <img src="images/50.png" class="question-image" alt="Question image for question 26">
+</div>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q50a" name="q50" value="a">
+                    <label for="q50a">
+                        <span class="custom-radio"></span>
+                        I'm never eating Italian food before.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q50b" name="q50" value="b">
+                    <label for="q50b">
+                        <span class="custom-radio"></span>
+                        I never eat Italian food before.
+                    </label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q50c" name="q50" value="c">
+                    <label for="q50c">
+                        <span class="custom-radio"></span>
+                        I've never eaten Italian food before.
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Кнопки проверки -->
+        <div class="buttons">
+            <button class="btn btn-check" id="checkBtn1">Check Part 1 (Q1-25) 🎯</button>
+            <button class="btn btn-check" id="checkBtn2">Check Part 2 (Q26-50) 🎯</button>
+            <button class="btn btn-check-all" id="checkAllBtn">Check Complete Test 🏆</button>
+        </div>
+        
+        <!-- Результаты -->
+        <div class="result" id="resultContainer1">
+            <h2>Part 1 Results</h2>
+            <div class="score" id="scoreDisplay1">0/25</div>
+            <div class="congratulations" id="congratulationsDisplay1">
+                Great job! You completed Part 1!
+            </div>
+        </div>
+        
+        <div class="result" id="resultContainer2">
+            <h2>Part 2 Results</h2>
+            <div class="score" id="scoreDisplay2">0/25</div>
+            <div class="congratulations" id="congratulationsDisplay2">
+                Great job! You completed Part 2!
+            </div>
+        </div>
+        
+        <div class="result" id="resultContainerAll">
+            <h2>Complete Test Results</h2>
+            <div class="score" id="scoreDisplayAll">0/50</div>
+            <div class="congratulations" id="congratulationsDisplayAll">
+                Great job! You completed the entire test!
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Create confetti effect
+        function createConfetti() {
+            const colors = ['#ff6b6b', '#4ecdc4', '#ffd93d', '#6b5b95', '#a8e6cf'];
+            for (let i = 0; i < 30; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.width = Math.random() * 15 + 5 + 'px';
+                confetti.style.height = confetti.style.width;
+                confetti.style.animationDuration = Math.random() * 3 + 2 + 's';
+                confetti.style.animationDelay = Math.random() * 2 + 's';
+                document.body.appendChild(confetti);
+                
+                // Remove confetti after animation
+                setTimeout(() => {
+                    confetti.remove();
+                }, 5000);
+            }
+        }
+        
+        // Correct answers for Part 1
+        const correctAnswersPart1 = {
+            q1: 'b', q2: 'a', q3: 'c', q4: 'c', q5: 'a',
+            q6: 'b', q7: 'c', q8: 'a', q9: 'b', q10: 'c',
+            q11: 'b', q12: 'b', q13: 'c', q14: 'b', q15: 'a',
+            q16: 'c', q17: 'a', q18: 'a', q19: 'c', q20: 'b',
+            q21: 'c', q22: 'c', q23: 'b', q24: 'b', q25: 'a'
+        };
+        
+        // Correct answers for Part 2
+        const correctAnswersPart2 = {
+            q26: 'c', q27: 'a', q28: 'c', q29: 'b', q30: 'a',
+            q31: 'c', q32: 'b', q33: 'c', q34: 'b', q35: 'c',
+            q36: 'a', q37: 'b', q38: 'c', q39: 'a', q40: 'b',
+            q41: 'c', q42: 'c', q43: 'b', q44: 'a', q45: 'c',
+            q46: 'b', q47: 'a', q48: 'a', q49: 'b', q50: 'c'
+        };
+        
+        // Function to get level recommendation based on score
+        function getLevelRecommendation(score) {
+            if (score >= 1 && score <= 7) return "Kid's Box 1";
+            if (score >= 8 && score <= 15) return "Kid's Box 2";
+            if (score >= 16 && score <= 23) return "Kid's Box 3";
+            if (score >= 24 && score <= 31) return "Kid's Box 4";
+            if (score >= 32 && score <= 39) return "Kid's Box 5";
+            if (score >= 40 && score <= 47) return "Kid's Box 6";
+            if (score >= 48 && score <= 50) return "Kid's Box 6 (Excellent!)";
+            return "Please take the test";
+        }
+        
+        // Check Part 1 answers
+        document.getElementById('checkBtn1').addEventListener('click', function() {
+            checkPart(1, correctAnswersPart1, 'resultContainer1', 'scoreDisplay1', 'congratulationsDisplay1');
+        });
+        
+        // Check Part 2 answers
+        document.getElementById('checkBtn2').addEventListener('click', function() {
+            checkPart(2, correctAnswersPart2, 'resultContainer2', 'scoreDisplay2', 'congratulationsDisplay2');
+        });
+        
+        // Check complete test
+        document.getElementById('checkAllBtn').addEventListener('click', function() {
+            const studentName = document.getElementById('student-name').value || "Student";
+            const studentClass = document.getElementById('student-class').value || "";
+            let totalScore = 0;
+            let totalQuestions = 0;
+            
+            // Check Part 1
+            let part1Score = 0;
+            for (let i = 1; i <= 25; i++) {
+                const questionName = `q${i}`;
+                const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+                if (selectedOption && selectedOption.value === correctAnswersPart1[questionName]) {
+                    part1Score++;
+                }
+            }
+            
+            // Check Part 2
+            let part2Score = 0;
+            for (let i = 26; i <= 50; i++) {
+                const questionName = `q${i}`;
+                const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+                if (selectedOption && selectedOption.value === correctAnswersPart2[questionName]) {
+                    part2Score++;
+                }
+            }
+            
+            totalScore = part1Score + part2Score;
+            totalQuestions = 50;
+            
+            // Calculate percentage
+            const percentage = Math.round((totalScore / totalQuestions) * 100);
+            
+            // Get level recommendation
+            const level = getLevelRecommendation(totalScore);
+            
+            // Display results
+            document.getElementById('scoreDisplayAll').innerHTML = `
+                ${totalScore}/${totalQuestions} (${percentage}%)<br>
+                <span style="font-size: 1.8rem; color: #6b5b95; display: block; margin-top: 10px;">
+                    📚 Level Recommendation: <strong>${level}</strong>
+                </span>
+            `;
+            
+            // Update congratulations text
+            let congratulationsText = "";
+            
+            if (totalScore === 50) {
+                congratulationsText = `Perfect score, ${studentName}! 🎉 You got all 50 questions right! You're an English superstar! ⭐⭐⭐`;
+            } else if (totalScore >= 40) {
+                congratulationsText = `Excellent work, ${studentName}! 🏆 You got ${totalScore} out of 50. You're doing amazing!`;
+            } else if (totalScore >= 30) {
+                congratulationsText = `Great job, ${studentName}! 👍 You got ${totalScore} out of 50. Keep up the good work!`;
+            } else if (totalScore >= 20) {
+                congratulationsText = `Good effort, ${studentName}! ✨ You got ${totalScore} out of 50. Keep practicing!`;
+            } else {
+                congratulationsText = `Nice try, ${studentName}! 🌟 You got ${totalScore} out of 50. Every practice makes you better!`;
+            }
+            
+            // Add level information
+            congratulationsText += `<br><div style="margin-top: 15px; padding: 10px; background-color: #e6f7f3; border-radius: 10px;">
+                <strong>📊 Placement Level:</strong> ${level}<br>
+                <small>Based on the Cambridge English Young Learners framework</small>
+            </div>`;
+            
+            // Add breakdown
+            congratulationsText += `<br><small>Part 1: ${part1Score}/25 | Part 2: ${part2Score}/25</small>`;
+            
+            // Add placement guide from the table
+            congratulationsText += `<br><div style="margin-top: 15px; background-color: #f8f9fa; padding: 15px; border-radius: 10px; border-left: 4px solid #4ecdc4;">
+                <strong>📊 Placement Guide (Cambridge English):</strong><br>
+                <div style="display: flex; flex-direction: column; gap: 5px; margin-top: 10px; text-align: left; font-size: 0.9rem;">
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">1–7 points:</span> Kid's Box 1</div>
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">8–15 points:</span> Kid's Box 2</div>
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">16–23 points:</span> Kid's Box 3</div>
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">24–31 points:</span> Kid's Box 4</div>
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">32–39 points:</span> Kid's Box 5</div>
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">40–47 points:</span> Kid's Box 6</div>
+                    <div><span style="display: inline-block; width: 100px; font-weight: bold;">48–50 points:</span> Kid's Box 6 (Excellent!)</div>
+                </div>
+            </div>`;
+            
+            // Add Telegram share button
+            congratulationsText += `
+                <div style="margin-top: 20px;">
+                    <button class="btn btn-telegram" id="telegramShareBtn">
+                        📤 Share Results in Telegram
+                    </button>
+                </div>
+            `;
+            
+            document.getElementById('congratulationsDisplayAll').innerHTML = congratulationsText;
+            
+            // Show result container
+            document.getElementById('resultContainerAll').style.display = 'block';
+            
+            // Hide other result containers
+            document.getElementById('resultContainer1').style.display = 'none';
+            document.getElementById('resultContainer2').style.display = 'none';
+            
+            // Scroll to results
+            document.getElementById('resultContainerAll').scrollIntoView({behavior: 'smooth'});
+            
+            // Add Telegram share functionality
+            setTimeout(() => {
+                const telegramBtn = document.getElementById('telegramShareBtn');
+                if (telegramBtn) {
+                    telegramBtn.addEventListener('click', function() {
+                        // Create message for Telegram
+                        const telegramText = `📚 *Kids English Placement Test Results* 📚
+
+👤 *Student:* ${studentName}
+🏫 *Class:* ${studentClass}
+
+🎯 *Total Score:* ${totalScore}/50 (${percentage}%)
+📊 *Level Recommendation:* ${level}
+
+📝 *Part 1:* ${part1Score}/25
+📝 *Part 2:* ${part2Score}/25
+
+🌟 *Congratulations on completing the test!* 🌟
+
+_Test completed on ${new Date().toLocaleDateString()}_`;
+
+                        // Encode for URL
+                        const encodedText = encodeURIComponent(telegramText);
+                        const currentUrl = encodeURIComponent(window.location.href);
+                        
+                        // Open Telegram share dialog
+                        window.open(`https://t.me/share/url?url=${currentUrl}&text=${encodedText}`, '_blank');
+                    });
+                }
+            }, 100);
+            
+            // Create celebration confetti if score is good
+            if (totalScore >= 40) {
+                createConfetti();
+            }
+        });
+        
+        // Helper function to check a specific part
+        function checkPart(partNum, correctAnswers, resultContainerId, scoreDisplayId, congratulationsId) {
+            const studentName = document.getElementById('student-name').value || "Student";
+            let score = 0;
+            const totalQuestions = 25;
+            
+            // Determine question range
+            const startQ = (partNum === 1) ? 1 : 26;
+            const endQ = (partNum === 1) ? 25 : 50;
+            
+            // Check each question
+            for (let i = startQ; i <= endQ; i++) {
+                const questionName = `q${i}`;
+                const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+                
+                if (selectedOption) {
+                    if (selectedOption.value === correctAnswers[questionName]) {
+                        score++;
+                    }
+                }
+            }
+            
+            // Calculate percentage
+            const percentage = Math.round((score / totalQuestions) * 100);
+            
+            // Display results
+            document.getElementById(scoreDisplayId).textContent = `${score}/${totalQuestions} (${percentage}%)`;
+            
+            // Update congratulations text
+            let congratulationsText = "";
+            
+            if (score === 25) {
+                congratulationsText = `Perfect score, ${studentName}! 🎉 You got all 25 questions right in Part ${partNum}!`;
+            } else if (score >= 20) {
+                congratulationsText = `Excellent work, ${studentName}! 🏆 You got ${score} out of 25 in Part ${partNum}.`;
+            } else if (score >= 15) {
+                congratulationsText = `Great job, ${studentName}! 👍 You got ${score} out of 25 in Part ${partNum}.`;
+            } else if (score >= 10) {
+                congratulationsText = `Good effort, ${studentName}! ✨ You got ${score} out of 25 in Part ${partNum}.`;
+            } else {
+                congratulationsText = `Nice try, ${studentName}! 🌟 You got ${score} out of 25 in Part ${partNum}.`;
+            }
+            
+            document.getElementById(congratulationsId).innerHTML = congratulationsText;
+            
+            // Show result container
+            document.getElementById(resultContainerId).style.display = 'block';
+            
+            // Hide other result containers
+            if (partNum === 1) {
+                document.getElementById('resultContainer2').style.display = 'none';
+                document.getElementById('resultContainerAll').style.display = 'none';
+            } else {
+                document.getElementById('resultContainer1').style.display = 'none';
+                document.getElementById('resultContainerAll').style.display = 'none';
+            }
+            
+            // Scroll to results
+            document.getElementById(resultContainerId).scrollIntoView({behavior: 'smooth'});
+            
+            // Create celebration confetti if score is good
+            if (score >= 20) {
+                createConfetti();
+            }
+        }
+        
+        // Highlight selected options for Part 1
+        document.addEventListener('DOMContentLoaded', function() {
+            // Part 1 selection highlighting
+            const imageOptions = document.querySelectorAll('.image-option');
+            imageOptions.forEach(option => {
+                const radio = option.querySelector('input[type="radio"]');
+                const content = option.querySelector('.option-content');
+                
+                content.addEventListener('click', function() {
+                    // First uncheck all options in this question visually
+                    const questionName = radio.name;
+                    const allOptions = document.querySelectorAll(`.image-option input[name="${questionName}"]`);
+                    
+                    allOptions.forEach(opt => {
+                        const optContent = opt.closest('.image-option').querySelector('.option-content');
+                        optContent.style.borderColor = 'transparent';
+                        optContent.style.backgroundColor = '';
+                        optContent.style.transform = '';
+                    });
+                    
+                    // Highlight selected option
+                    content.style.borderColor = '#4ecdc4';
+                    content.style.backgroundColor = '#d4f1eb';
+                    content.style.transform = 'scale(1.05)';
+                });
+            });
+            
+            // Part 2 selection highlighting
+            const optionsPart2 = document.querySelectorAll('.option');
+            optionsPart2.forEach(option => {
+                const radio = option.querySelector('input[type="radio"]');
+                const label = option.querySelector('label');
+                
+                label.addEventListener('click', function() {
+                    // Убираем выделение у всех опций этого вопроса
+                    const questionName = radio.name;
+                    const allOptions = document.querySelectorAll(`input[name="${questionName}"]`);
+                    allOptions.forEach(opt => {
+                        opt.checked = false;
+                        const lbl = opt.nextElementSibling;
+                        lbl.style.backgroundColor = '';
+                        lbl.style.borderLeft = '2px solid transparent';
+                        lbl.style.fontWeight = 'normal';
+                        const customRadio = lbl.querySelector('.custom-radio');
+                        if (customRadio) {
+                            customRadio.style.backgroundColor = '';
+                            customRadio.style.borderColor = '#6b5b95';
+                        }
+                    });
+                    
+                    // Выделяем выбранную
+                    radio.checked = true;
+                    label.style.backgroundColor = '#e6e6fa';
+                    label.style.borderLeft = '6px solid #6b5b95';
+                    label.style.fontWeight = 'bold';
+                    const customRadio = label.querySelector('.custom-radio');
+                    if (customRadio) {
+                        customRadio.style.backgroundColor = '#6b5b95';
+                        customRadio.style.borderColor = '#1a535c';
+                    }
+                });
+            });
+            
+            // Load saved data
+            if (localStorage.getItem('studentName')) {
+                document.getElementById('student-name').value = localStorage.getItem('studentName');
+            }
+            if (localStorage.getItem('studentClass')) {
+                document.getElementById('student-class').value = localStorage.getItem('studentClass');
+            }
+            
+            // Save data on input
+            document.getElementById('student-name').addEventListener('input', function() {
+                localStorage.setItem('studentName', this.value);
+            });
+            
+            document.getElementById('student-class').addEventListener('input', function() {
+                localStorage.setItem('studentClass', this.value);
+            });
+        });
+    </script>
+</body>
+</html>
